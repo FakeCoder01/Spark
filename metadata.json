@@ -1,0 +1,7 @@
+{
+  "name": "Spark - AI Dating",
+  "description": "A modern, intelligent dating experience featuring AI-powered matching, icebreakers, and a beautiful fluid interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
